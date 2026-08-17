@@ -17,10 +17,12 @@ permalink: /contact/
  <div class="involvement-section mb-5">
  <h3 class="section-title text-center mb-4">💬 Join the OnSSET Community</h3>
 
+ <!-- CMS:section id=get_involved_join_the_onsset_community -->
  <p class="text-center lead mb-4">
  Get involved in the open-source OnSSET community — a global network of energy planners, developers, and researchers 
  collaborating to accelerate electricity access through transparent, data-driven tools.
  </p>
+ <!-- /CMS:section -->
 
  {% include forum_cta.html %}
 
@@ -32,17 +34,23 @@ permalink: /contact/
  <div class="benefit-card text-center">
  {% octicon tools height:40 class:"fill-blue mb-3" aria-label:tools %}
  <h5>Collaborate & Troubleshoot</h5>
+ <!-- CMS:section id=get_involved_collaborate_troubleshoot -->
  <p class="text-gray">Exchange technical knowledge, share data workflows, and improve electrification analysis together.</p>
+ <!-- /CMS:section -->
  </div>
  <div class="benefit-card text-center">
  {% octicon checklist height:40 class:"fill-blue mb-3" aria-label:checklist %}
  <h5>Share Research</h5>
+ <!-- CMS:section id=get_involved_share_research -->
  <p class="text-gray">Publish case studies, visualisations, and insights from your national or regional OnSSET work.</p>
+ <!-- /CMS:section -->
  </div>
  <div class="benefit-card text-center">
  <img src="{{ '/assets/img/sparkles.svg' | relative_url }}" height="40" class="mb-3" alt="Events">
  <h5>Stay Updated</h5>
+ <!-- CMS:section id=get_involved_stay_updated -->
  <p class="text-gray">Follow upcoming training programmes, EMP events, and global workshops featuring OnSSET.</p>
+ <!-- /CMS:section -->
  </div>
  </div>
  </div>
@@ -51,7 +59,9 @@ permalink: /contact/
  <div class="involvement-section mb-5 text-center">
  <h3 class="section-title mb-4">🌐 Follow & Connect</h3>
 
+ <!-- CMS:section id=get_involved_follow_connect -->
  <p class="text-gray mb-4">Stay connected with OnSSET updates and learning opportunities:</p>
+ <!-- /CMS:section -->
 
  <div class="social-links mb-4">
  <a href="https://www.linkedin.com/company/onsset-open-source-spatial-electrification-tool/posts/?feedView=all" 
@@ -93,21 +103,27 @@ permalink: /contact/
 
  <div class="contribution-section text-left mx-auto content-max-700">
  <h5>Contribute to the OnSSET Repository</h5>
+ <!-- CMS:section id=get_involved_contribute_to_the_onsset_repository -->
  <p>Want to improve OnSSET, share data, or enhance documentation? 
  Contributions from users and developers are welcome.</p>
+ <!-- /CMS:section -->
 
  <h6>How to contribute:</h6>
+ <!-- CMS:section id=get_involved_how_to_contribute -->
  <ul class="contribution-steps">
  <li>Fork the repository: <a href="https://github.com/OnSSET/onsset" target="_blank">github.com/OnSSET/onsset</a></li>
  <li>Edit or add content (e.g., documentation, case studies, or datasets)</li>
  <li>Submit a pull request</li>
  <li>The OnSSET maintainers will review and merge approved changes</li>
  </ul>
+ <!-- /CMS:section -->
 
+ <!-- CMS:section id=get_involved_how_to_contribute_2 -->
  <p class="text-muted">
  OnSSET is a collaborative open-source project — your contributions help 
  advance transparent, data-driven energy access planning globally.
  </p>
+ <!-- /CMS:section -->
  </div>
  </div>
  </div>

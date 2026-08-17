@@ -17,6 +17,7 @@ permalink: /learning_capacity/
       <h3 class="alt-h3 mt-3">
         📘 Open University Course on Electricity Access Modelling using OnSSET
       </h3>
+      <!-- CMS:section id=learning_capacity_open_university_course_on_electricity -->
       <p class="animate-in">
         Discover the fundamentals of geospatial energy modelling and learn how to build your own electrification analysis. 
         This course introduces key concepts in integrating spatial data into energy planning, offering insights into global energy 
@@ -24,6 +25,7 @@ permalink: /learning_capacity/
         Tool (OnSSET) and essential GIS methods, culminating in the creation of a country-level electrification model using the Global 
         Electrification Platform (GEP).
       </p>
+      <!-- /CMS:section -->
       <p class="animate-in">
         <a href="https://www.open.edu/openlearncreate/course/view.php?id=11707" 
            class="btn btn-outline-primary sky-blue-accent">
@@ -35,20 +37,24 @@ permalink: /learning_capacity/
     <!-- Future Learning Tools -->
     <div class="mt-5 animate-in">
       <h3 class="alt-h3">🧰 User Interface / Download Links</h3>
+      <!-- CMS:section id=learning_capacity_user_interface_download_links -->
       <p class="animate-in">
         <em>Not yet available</em> — A Modelling User Interface for OnSSET is under development. 
         This interface will enhance your skills in energy systems modelling with user-friendly features 
         and additional learning materials, enabling comprehensive national-level analysis.
       </p>
+      <!-- /CMS:section -->
     </div>
 
     <div class="mt-4 animate-in">
       <h3 class="alt-h3">🚀 Coming Soon</h3>
+      <!-- CMS:section id=learning_capacity_coming_soon -->
       <ul class="animate-in">
         <li>Starter Data Kits</li>
         <li>Flatpack Program</li>
         <li>Energy Modelling Community (YouTube Playlist)</li>
       </ul>
+      <!-- /CMS:section -->
     </div>
 
     <!-- EMP Section -->
@@ -56,11 +62,13 @@ permalink: /learning_capacity/
       <h3 class="alt-h3">
         🌍 Energy Modelling Platforms (EMPs)
       </h3>
+      <!-- CMS:section id=learning_capacity_energy_modelling_platforms_emps -->
       <p class="animate-in">
         OnSSET has been part of all EMP-G and EMP-A events since 2018, teaching the tool to over 
         200 analysts worldwide. These sessions build national capacity in developing least-cost 
         electrification pathways and integrating spatial analysis into energy system planning.
       </p>
+      <!-- /CMS:section -->
       <p class="animate-in">
         <a href="https://climatecompatiblegrowth.com/energy-modelling-platform/" 
            class="btn btn-outline-light">Learn more →</a>
@@ -99,9 +107,11 @@ permalink: /learning_capacity/
       <div class="clearfix gutter-spacious mt-5">
         <div class="col-md-12 animate-in mb-4">
           <h3 class="alt-h3 mb-3">EMP-Adjacent Events</h3>
+          <!-- CMS:section id=learning_capacity_emp_adjacent_events -->
           <p class="text-gray">
             These additional capacity building activities have used OnSSET outside the formal EMP series:
           </p>
+          <!-- /CMS:section -->
           <ul>
             {% for adjacent in site.data.learning_events.adjacent_events %}
             <li class="animate-in">{{ adjacent.flag }} 

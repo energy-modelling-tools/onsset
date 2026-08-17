@@ -10,26 +10,33 @@ permalink: /applications/
   </div>
 
   <div class="applications-content text-left">
+    <!-- CMS:section id=application_onsset_applications -->
     <p class="lead mb-4">
       <em>“OnSSET is a fundamental building block for a wide range of applications across government, industry, and academia. Several examples include:”</em>
     </p>
+    <!-- /CMS:section -->
 
     <div class="applications-grid">
       <!-- Governments -->
       <div class="application-category">
         <h3 class="category-title">Governments</h3>
+        <!-- CMS:section id=application_governments -->
         <p>
           OnSSET has supported electrification efforts in many countries around the globe including Afghanistan, Nigeria, Ethiopia, Kenya, India, Tanzania, Madagascar and Benin as part of joint collaborations with the World Bank, the United Nations, and SNV.
         </p>
+        <!-- /CMS:section -->
+        <!-- CMS:section id=application_governments_2 -->
         <ul class="application-list">
           <li><a href="https://energypedia.info/wiki/File:A_GIS_approach_to_electrification_planning_in_Afghanistan.pdf" target="_blank">Afghanistan: A GIS approach to electrification planning in Afghanistan</a></li>
           <li><a href="https://www.energy.kth.se/energy-systems/completed-projects/least-cost-electrification-pathways-for-benin-1.1199071" target="_blank">Benin: Least-cost electrification Pathways for Benin</a></li>
-        </ul>  
+        </ul>
+        <!-- /CMS:section -->  
       </div>
 
       <!-- Industry and Think Tanks -->
       <div class="application-category">
         <h3 class="category-title">Industry and Think Tanks</h3>
+        <!-- CMS:section id=application_industry_and_think_tanks -->
         <ul class="application-list">
           <li><a href="https://electrifynow.energydata.info/" target="_blank">Global Electrification Platform</a> – An open-access, interactive online platform providing electrification investment scenarios for multiple countries. The GEP informs key global reports such as <em>Tracking SDG7</em> and <em>Mini-grids for Half a Billion People</em>.</li>
 
@@ -39,12 +46,16 @@ permalink: /applications/
 
           <li><a href="https://accessplanning.irena.org/" target="_blank">IRENA West Africa Electrification Platform</a> – An interactive platform providing investment scenario insights for West African countries.</li>
         </ul>
+        <!-- /CMS:section -->
       </div>
 
       <!-- Academia -->
       <div class="application-category">
         <h3 class="category-title">Academia</h3>
+        <!-- CMS:section id=application_academia -->
         <p>OnSSET has been widely applied in academic research to advance understanding of electrification planning, least-cost pathways, and the integration of social, environmental, and financial factors. Selected publications include:</p>
+        <!-- /CMS:section -->
+        <!-- CMS:section id=application_academia_2 -->
         <ul class="application-list">
           <li><a href="https://doi.org/10.3390/en16186489" target="_blank">Comparison of Least-Cost Pathways towards Universal Electricity Access in Somalia</a>, Energies, 2023.</li>
           <li><a href="https://doi.org/10.1007/s43937-023-00014-4" target="_blank">Exploring Long-Term Electrification Pathway Dynamics: Ethiopia</a>, Discover Energy, 2023.</li>
@@ -55,6 +66,7 @@ permalink: /applications/
           <li><a href="https://doi.org/10.1088/1748-9326/aa7b29" target="_blank">Lighting the World: The First Application of OnSSET in Sub-Saharan Africa</a>, Environmental Research Letters, 2017.</li>
           <li><a href="https://doi.org/10.1016/j.esd.2015.09.007" target="_blank">A GIS-Based Approach for Electrification Planning – Nigeria</a>, Energy for Sustainable Development, 2015.</li>
         </ul>
+        <!-- /CMS:section -->
       </div>
     </div>
   </div>
@@ -73,29 +85,35 @@ permalink: /applications/
 
         <div class="slide-card">
           <h3>Kenya Electrification Pathways</h3>
+          <!-- CMS:section id=application_kenya_electrification_pathways -->
           <p>
             <a href="https://doi.org/10.1088/1748-9326/aa7e18" target="_blank">
               Electrification pathways for Kenya – linking spatial electrification analysis and medium to long-term energy planning
             </a>
           </p>
+          <!-- /CMS:section -->
         </div>
 
         <div class="slide-card">
           <h3>Planning with Justice – Tanzania</h3>
+          <!-- CMS:section id=application_planning_with_justice_tanzania -->
           <p>
             <a href="https://doi.org/10.1016/j.apenergy.2020.114749" target="_blank">
               Using spatial modelling to incorporate justice in electricity pricing – The case of Tanzania
             </a>
           </p>
+          <!-- /CMS:section -->
         </div>
 
         <div class="slide-card">
           <h3>Urban–Rural Electrification Data</h3>
+          <!-- CMS:section id=application_urban_rural_electrification_data -->
           <p>
             <a href="https://doi.org/10.1038/s41597-021-00897-9" target="_blank">
               Population cluster data to assess the urban–rural split and electrification in Sub-Saharan Africa
             </a>
           </p>
+          <!-- /CMS:section -->
         </div>
 
       </div>
@@ -110,7 +128,9 @@ permalink: /applications/
 <section class="container-lg p-responsive py-4 py-md-6 my-lg-6">
   <div class="recommended-reading">
     <h2 class="alt-h2 text-center mb-4">Recommended Reading</h2>
+    <!-- CMS:section id=application_recommended_reading -->
     <p class="text-center mb-5">For a broader analysis of applications and advancements in OnSSET, see the following peer-reviewed publications:</p>
+    <!-- /CMS:section -->
 
     <div class="publications-list">
       {% for publication in site.data.publications %}
