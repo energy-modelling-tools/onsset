@@ -26,10 +26,8 @@ permalink: /about/
       <div class="col-md-12 animate-out mb-2">
         <!-- CMS:section id=about_what_does_it_do -->
         <p class="alt-lead text-gray text-justify-between col-md-15 mx-auto">
-          OnSSET is designed to complement existing energy planning models that do not consider geographical 
-          characteristics related to energy. It provides invaluable support to policymakers and decision makers 
-          seeking least-cost electrification strategies.
-        </p>
+        OnSSET is designed to complement existing energy planning models that do not consider geographical characteristics related to energy. It provides invaluable support to policymakers and decision makers seeking least-cost electrification strategies at national scale.
+      </p>
         <!-- /CMS:section -->
       </div>
 
